@@ -1,0 +1,45 @@
+@mixin title($weight, $color) {
+    font-weight: $weight;
+    color: $color;
+    font-size: 48px;
+    @media (max-width: 991px) {
+        font-size: 40px;
+    }
+    @media (max-width: 767px) {
+        font-size: 32px;
+    }
+}
+@mixin content($weight, $color) {
+    font-weight: $weight;
+    color: $color;
+    font-size: 38px;
+    @media (max-width: 991px) {
+        font-size: 30px;
+    }
+    @media (max-width: 767px) {
+        font-size: 26px;
+    }
+}
+@mixin text($weight, $color) {
+    font-weight: $weight;
+    color: $color;
+    font-size: 20px;
+    @media (max-width: 767px) {
+        font-size: 17px;
+    }
+}
+@mixin button($bg, $color, $padding, $radius) {
+    background-color: $bg;
+    color: $color;
+    padding: $padding;
+    border-radius: $radius;
+    @media (max-width: 1199px) {
+        padding: $padding / 1.5;
+    }
+    @media (max-width: 991px) {
+        padding: $padding / 1.5;
+    }
+    @media (max-width: 767px) {
+        padding: $padding / 1.5;
+    }
+}

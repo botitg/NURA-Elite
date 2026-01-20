@@ -1,0 +1,71 @@
+.header {
+    height: 170px;
+    width: 100%;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    z-index: 999;
+    &__nav {
+        display: flex;
+        justify-content: space-between;
+        &__logo {
+            min-width: 160px;
+            img {
+                width: 100%;
+            }
+        }
+        .list{
+            display: flex;
+            gap: 25px;
+            flex-direction: column;
+            &__up{
+                display: flex;
+                gap: 40px;
+                align-items: center;
+                justify-content: flex-end;
+                &__item{
+                    font-size: 26px;
+                    color: white;
+                }
+                &__btn{
+                    padding: 10px 20px;
+                    color: $white;
+                    font-size: 20px;
+                    border: 1px solid $orange;
+                    background-color: transparent;
+                    transition: all 0.3s ease;
+                    &:hover{
+                        background-color: $orange;
+                        color: $black;
+                        border: 1px solid $orange;
+                    }
+                }
+            }
+            &__down{
+                display: flex;
+                gap: 25px;
+                align-items: center;
+                &__item{
+                    font-size: 16px;
+                    position: relative;
+                    color: $white;
+                    &::before{
+                        content: "";
+                        width: 0%;
+                        height: 2px;
+                        background-color: $orange;
+                        position: absolute;
+                        right: 0;
+                        bottom: -3px;
+                        transition: all 0.3s ease;
+                    }
+                    &:hover::before{
+                        width: 100%;
+                        left: 0;
+                    }
+                }
+            }
+
+        }
+    }
+}

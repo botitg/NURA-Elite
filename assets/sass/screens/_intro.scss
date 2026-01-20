@@ -1,0 +1,83 @@
+.intro {
+    padding: 265px 0 120px 0;
+    background-image: url('../../img/home/intro-bg.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    &__content {
+        display: flex;
+        gap: 28px;
+        &__main {
+            min-width: 300px;
+            flex: 2;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: flex-start;
+            .title {
+                @include content(700, $white);
+            }
+            .btn {
+                @include button($orange, $black, 15px 30px, 0px);
+                font-size: 18px;
+                font-weight: 700;
+                transition: all 0.3s ease;
+                border: 1px solid $orange;
+                &:hover {
+                    background-color: transparent;
+                    color: $orange;
+                }
+            }
+            .amount {
+                @include content(700, $white);
+            }
+            .wrapper {
+                display: flex;
+                gap: 26px;
+                align-items: center;
+                &__card {
+                    display: flex;
+                    gap: 20px;
+                    align-items: center;
+                    &__span {
+                        font-size: 128px;
+                        font-weight: 400;
+                        color: $white;
+                        @media (max-width: 1199px) {
+                            font-size: 100px;
+                        }
+
+                        @media (max-width: 991px) {
+                            font-size: 80px;
+                        }
+
+                        @media (max-width: 767px) {
+                            font-size: 60px;
+                        }
+                    }
+                    &__text{
+                        @include text(400, $white);
+                        width: 100px;
+                    }
+                }
+            }
+        }
+        &__dates {
+            min-width: 300px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: flex-end;
+            .text{
+                font-size: 16px;
+                font-weight: 400;
+                color: $white;
+                width: 65%;
+                &__span{
+                    font-weight: 700;
+                }
+            }
+        }
+    }
+}
