@@ -1,5 +1,5 @@
 .location {
-    padding: 90px 0;
+    padding: 90px 0 140px 0;
     position: relative;
     .frame {
         position: absolute;
@@ -50,8 +50,8 @@
                 width: 876px;
                 height: 453px;
                 position: absolute;
-                bottom: -45px;
-                right: -345px;
+                top: 60px;
+                right: -355px;
                 z-index: -2;
             }
         }

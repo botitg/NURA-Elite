@@ -1,0 +1,56 @@
+.benefits {
+    padding: 100px 0;
+    position: relative;
+    .frame{
+        position: absolute;
+        left: -50px;
+        bottom: 10px;
+    }
+    .line {
+        width: 80%;
+        height: 100%;
+        background-color: $milk;
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        z-index: -1;
+    }
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 57px;
+        &__title{
+            @include title(700, $dark-gray);
+            width: 50%;
+        }
+        .img{
+            min-width: 400px;
+            flex: 1;
+            position: relative;
+            img{
+                width: 100%;
+                margin-left: 70px;
+            }
+        }
+        &__wrapper{
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+            .card{
+                min-width: 410px;
+                flex: 1;
+                display: flex;
+                gap: 18px;
+                align-items: center;
+                &__icon{
+                    font-size: 35px;
+                    color: $black;
+                }
+                &__text{
+                    @include text(300, $dark-gray);
+                    width: 50%;
+                }
+            }
+        }
+    }
+}

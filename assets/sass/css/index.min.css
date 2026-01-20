@@ -486,7 +486,7 @@ li {
 }
 
 .location {
-  padding: 90px 0;
+  padding: 90px 0 140px 0;
   position: relative;
 }
 .location .frame {
@@ -558,7 +558,83 @@ li {
   width: 876px;
   height: 453px;
   position: absolute;
-  bottom: -45px;
-  right: -345px;
+  top: 60px;
+  right: -355px;
   z-index: -2;
+}
+
+.benefits {
+  padding: 100px 0;
+  position: relative;
+}
+.benefits .frame {
+  position: absolute;
+  left: -50px;
+  bottom: 10px;
+}
+.benefits .line {
+  width: 80%;
+  height: 100%;
+  background-color: #F9F4F4;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  z-index: -1;
+}
+.benefits__content {
+  display: flex;
+  flex-direction: column;
+  gap: 57px;
+}
+.benefits__content__title {
+  font-weight: 700;
+  color: #333333;
+  font-size: 48px;
+  width: 50%;
+}
+@media (max-width: 991px) {
+  .benefits__content__title {
+    font-size: 40px;
+  }
+}
+@media (max-width: 767px) {
+  .benefits__content__title {
+    font-size: 32px;
+  }
+}
+.benefits__content .img {
+  min-width: 400px;
+  flex: 1;
+  position: relative;
+}
+.benefits__content .img img {
+  width: 100%;
+  margin-left: 70px;
+}
+.benefits__content__wrapper {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.benefits__content__wrapper .card {
+  min-width: 410px;
+  flex: 1;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+.benefits__content__wrapper .card__icon {
+  font-size: 35px;
+  color: #000;
+}
+.benefits__content__wrapper .card__text {
+  font-weight: 300;
+  color: #333333;
+  font-size: 20px;
+  width: 50%;
+}
+@media (max-width: 767px) {
+  .benefits__content__wrapper .card__text {
+    font-size: 17px;
+  }
 }/*# sourceMappingURL=index.min.css.map */
