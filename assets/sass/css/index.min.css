@@ -488,6 +488,7 @@ li {
 .location {
   padding: 90px 0 140px 0;
   position: relative;
+  overflow: hidden;
 }
 .location .frame {
   position: absolute;
